@@ -24,7 +24,7 @@ export const Drawer = () => {
       handlePathChange()
   }, [searchParams, pathname, handlePathChange])
 
-  useEffect(handlePathChange, [])
+  useEffect(handlePathChange, [handlePathChange])
 
   return (
     <div>

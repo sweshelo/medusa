@@ -53,7 +53,7 @@ export const PrefectureRankingPage = ({
           <PlayerCard
             player={{ name: player.player_name }}
             chara={player.chara ?? undefined}
-            key={`${player.player_name}-${index}`}
+            key={player.player_name}
           >
             <div className="flex items-center">
               <Shiny
