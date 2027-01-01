@@ -58,7 +58,7 @@
     "lint-staged": "^17.0.0",
     "react-scan": "^0.4.3",
     "rimraf": "^6.1.4",
-    "sass": "^1.108.2",
+    "sass": "^2.0.0",
     "tailwindcss": "^4.3.5",
     "typescript": "^5.9.3"
   },
